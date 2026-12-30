@@ -1,0 +1,18 @@
+{
+  "name": "Cindy Tracker",
+  "short_name": "Cindy",
+  "description": "Track Cindy workouts, rounds, time, effort, soreness and history.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101510",
+  "theme_color": "#101510",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
